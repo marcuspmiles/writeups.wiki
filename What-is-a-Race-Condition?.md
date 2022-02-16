@@ -11,7 +11,7 @@ Take a look at this java race condition example from Crunchify.  You will notice
 For information on how to avoid Race Conditions in your java applications, visit the link from `Source` in this write-up.
 
 # Impact
-An attacker can utilize race conditions to access sensitive parts of an application and obtain secret data.  In the example above, an attacker could make multiple requests to the banking servers to deposit or withdraw money regardless if the request is valid or not.  Race conditions are not only found in web applications, they can be found in network environments and specific file systems as well.
+An attacker can utilize race conditions to access sensitive parts of an application and obtain secret data.  In the example above, an attacker could make multiple requests to the banking servers to deposit or withdraw money regardless if the requests are valid or not.  Race conditions are not only found in web applications, they can be found in network environments and specific file systems as well.
 
 # Note
 There are numerous SAST (static application security testing) tools that can help you to detect race conditions and other vulnerabilities.  These tools are developed to query and search for specific functions or bugs within your code and then alert you about any possible security flaws.
